@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Jais-Abhi/DSA-Java/tree/master/1202-smallest-string-with-swaps) |
+| [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,8 +84,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jais-Abhi/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
+| [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
 ## Queue
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jais-Abhi/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
+| [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
+## Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
+## Data Stream
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
