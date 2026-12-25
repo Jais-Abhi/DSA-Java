@@ -23,6 +23,7 @@ class MyCircularQueue {
         if(size == 0) {
             front = new Node(value);
             rear = front;
+            rear.next = front;
             size++;
             return true;
         }
@@ -48,14 +49,13 @@ class MyCircularQueue {
     }
     
     public int Front() {
-        if(size>0) return front.val;
-        else return -1;
+        
+        return isEmpty() ? -1 : front.val;
         
     }
     
     public int Rear() {
-        if(size>0) return rear.val;
-        else return -1;
+        return isEmpty() ? -1 : rear.val;
     }
     
     public boolean isEmpty() {
