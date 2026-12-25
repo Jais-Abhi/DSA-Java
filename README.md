@@ -82,15 +82,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Jais-Abhi/DSA-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jais-Abhi/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Jais-Abhi/DSA-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jais-Abhi/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 | [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Jais-Abhi/DSA-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jais-Abhi/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 | [1670-design-front-middle-back-queue](https://github.com/Jais-Abhi/DSA-Java/tree/master/1670-design-front-middle-back-queue) |
 ## Linked List
