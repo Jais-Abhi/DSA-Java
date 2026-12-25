@@ -1,8 +1,8 @@
 class MyQueue {
     Stack<Integer> st;
+
     public MyQueue() {
         st = new Stack<>();
-
     }
     
     public void push(int x) {
@@ -14,11 +14,11 @@ class MyQueue {
         while(st.size()>1){
             temp.push(st.pop());
         }
-        int x = st.pop();
+        int el = st.pop();
         while(!temp.isEmpty()){
             st.push(temp.pop());
         }
-        return x;
+        return el;
     }
     
     public int peek() {
@@ -26,11 +26,11 @@ class MyQueue {
         while(st.size()>1){
             temp.push(st.pop());
         }
-        int x = st.peek();
+        int el = st.peek();
         while(!temp.isEmpty()){
             st.push(temp.pop());
         }
-        return x;
+        return el;
     }
     
     public boolean empty() {
