@@ -1,47 +1,52 @@
 class MyCircularQueue {
-    class Node{
-        int val;
-        Node next;
-        Node(int val){
-            this.val = val;
-            this.next = null;
-        }
-    }
-    Node front;
-    Node rear;
-    int size;
+    int[] arr;
+    int front;
+    int rear;
     int capacity;
-
+    int size;
     public MyCircularQueue(int k) {
-        front  = null;
-        rear = null;
-        size = 0;
+        arr = new int[k];
+        front=0;
+        rear=0;
+        size=0;
         capacity = k;
     }
     
     public boolean enQueue(int value) {
-        if(size == 0) {
-            front = new Node(value);
-            rear = front;
-            rear.next = front;
+        if(size ==0){
+            arr[front] = value;
             size++;
             return true;
         }
-        else if(size< capacity){
-            Node temp = new Node(value);
-            rear.next = temp;
-            rear = rear.next;
-            rear.next = front;
+        if(size<capacity){
+            if(rear == arr.length-1){
+                rear = 0;
+                arr[rear] = value;
+            }
+            else{
+                arr[rear+1] = value;
+                rear++;
+            }
+            
             size++;
             return true;
         }
         else return false;
+        
     }
     
     public boolean deQueue() {
+        if(size == 1){
+            arr[front] = -1;
+            size--;
+            return true;
+        }
         if(size>0){
-            front = front.next;
-            rear.next = front;
+            arr[front] = -1;
+            if(front == arr.length-1 ){
+                front = 0;
+            }
+            else front++;
             size--;
             return true;
         }
@@ -49,21 +54,19 @@ class MyCircularQueue {
     }
     
     public int Front() {
-        
-        return isEmpty() ? -1 : front.val;
-        
+        return isEmpty() ? -1 : arr[front];
     }
     
     public int Rear() {
-        return isEmpty() ? -1 : rear.val;
+        return isEmpty() ? -1 : arr[rear];
     }
     
     public boolean isEmpty() {
-        return size==0;
+        return size==0 ? true : false;
     }
     
     public boolean isFull() {
-        return size == capacity;
+        return size == capacity ? true : false;
     }
 }
 
